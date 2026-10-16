@@ -1,0 +1,1 @@
+SignLink by ChesTeRcs · [Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4453) · [GitHub](https://github.com/chestercs/valheim-signlink-mod) · code MIT, art CC BY 4.0 · not affiliated with Iron Gate

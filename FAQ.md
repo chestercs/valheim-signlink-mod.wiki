@@ -1,0 +1,59 @@
+# FAQ
+
+**Do my friends need SignLink to see my pictures?**
+No. A SignLink picture is ordinary sign text saved in the world, so every player sees it, with or without the mod.
+Only the player who makes or edits pictures needs it. Animated pieces move for SignLink players; everyone else sees
+their first frame.
+
+**Does the server need anything?**
+No. SignLink is client-side only: no server plugin, no config sync. A dedicated server does not need it.
+
+**What happens if I uninstall it?**
+The pictures stay as normal signs. Your images folder, thumbnails and settings can be deleted by hand if you like
+(see [[Getting started|Getting-Started]]).
+
+**Why does my picture look coarser on a server than in single player?**
+On a server every player who walks up downloads the signs around them first, so SignLink keeps a shared world
+playable: at most 300 KB on one sign and 600 KB for all SignLink signs within 100 m. A big picture then gets fewer,
+bigger pixels. The *Max (multiplayer)* button picks the most detail that fits. See [[Multiplayer]] for side-by-side
+comparisons.
+
+**Where do my own pictures go?**
+Into `BepInEx/config/SignLink/images` (PNG, JPG or GIF). The *Open folder* button in the window opens it. Six
+public-domain paintings are there to start with.
+
+**My GIF moves for me but not for my friend. Why?**
+A GIF's frames are not saved in the world: it moves on every computer that has the GIF file in its images folder.
+Give your friends the file; everyone else sees its first frame. The built-in animated art pieces are different: their
+frames are saved on the sign and move for every SignLink player.
+
+**A friend without the mod pressed E on my picture and it broke.**
+The game's own sign editor cuts long text to 50 characters when Enter is pressed (Escape leaves it alone). Protect
+the sign with a ward, or hide the sign in a wall or the ground with only its picture out (3 Place slides the picture
+along the sign). With SignLink, E opens SignLink instead.
+
+**Big pictures make the game hitch for a moment when I walk up. Is that SignLink?**
+No, it is the game building the text of a large sign, and it happens the same way without the mod. The download
+itself does not stop the game. Smaller pictures and fewer of them in one place help.
+
+**Can I put a picture on the floor or the ceiling?**
+Yes: on 3 Place lay the sign face up for a floor or face down for a ceiling, and tilt or turn it as you like. A sign
+is still a building piece and needs support, so a ceiling picture's sign has to touch the beam or floor it hangs
+from.
+
+**Does it work with a controller?**
+No, keyboard and mouse only.
+
+**Is the developer API a risk?**
+It is off by default and players never need it. When switched on it listens on your own computer only (or your home
+network, if you allow it), needs a password on every request, and can only touch signs, under the same rules as the
+window. See [[Developer API|Developer-API]].
+
+**Can I use the art pieces in my own mod or pack?**
+Yes. The code is MIT and the art library is CC BY 4.0: credit "SignLink by ChesTeRcs" when you share the pieces
+themselves. Playing with them, screenshots and videos need no credit. See [[Credits and licence|Credits-and-Licence]].
+
+**Where do I report a bug or suggest an idea?**
+On [GitHub Issues](https://github.com/chestercs/valheim-signlink-mod/issues/new/choose): the bug report form asks for
+the versions and the log, which makes it much faster to find. You can also comment on
+[Nexus Mods](https://www.nexusmods.com/valheim/mods/4453).
