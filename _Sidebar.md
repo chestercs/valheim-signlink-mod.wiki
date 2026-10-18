@@ -10,8 +10,6 @@
 - [[FAQ]]
 
 **Developers**
-- [[Developer API|Developer-API]]
-- [[API reference|API-Reference]]
 - [[What a sign can hold|What-a-Sign-Can-Hold]]
 
 **More**

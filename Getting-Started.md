@@ -9,10 +9,10 @@ BepInExPack Valheim comes with it as a dependency.
 **With Vortex:** *Mod Manager Download* on [the Nexus Mods page](https://www.nexusmods.com/valheim/mods/4453).
 
 **By hand:** install [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/), then
-unpack `SignLink-1.0.2-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
+unpack `SignLink-1.0.3-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
 into the Valheim folder: the mod goes to `BepInEx/plugins/SignLink/`.
 
-Put your pictures into `BepInEx/config/SignLink/images`. The *Open folder* button in the window opens it. Folders inside
+Put your pictures into `SignLink/images` in the game's own data folder, next to your worlds (on Windows `%USERPROFILE%\AppData\LocalLow\IronGate\Valheim\SignLink\images`). The *Open folder* button in the window opens it. Folders inside
 it work too: copy a whole folder in, and the Picture list shows it (→ opens a folder, ← goes back up). A sign remembers
 its picture's folder, so friends want the file in the same folder of their own images folder.
 
@@ -20,8 +20,8 @@ All settings are in the window's *Settings* tab (the file is `BepInEx/config/Pet
 player guide, every setting and its default, is in [`mod/package/README.md`](Player-Guide).
 
 **Uninstall:** remove it in the mod manager, or delete `BepInEx/plugins/SignLink.dll`. The pictures stay as ordinary
-signs. Optional: delete `BepInEx/config/SignLink/` (your images), `BepInEx/cache/SignLink/` (thumbnails) and
-`BepInEx/config/PetyusPolisz.SignLink.cfg`.
+signs. Optional: delete the `SignLink` folder in the game's data folder (your images), `BepInEx/cache/SignLink/`
+(thumbnails) and `BepInEx/config/PetyusPolisz.SignLink.cfg`.
 
 
 ## Your first picture

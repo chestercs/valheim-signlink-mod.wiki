@@ -19,11 +19,13 @@ bigger pixels. The *Max (multiplayer)* button picks the most detail that fits. S
 comparisons.
 
 **Where do my own pictures go?**
-Into `BepInEx/config/SignLink/images` (PNG, JPG or GIF). The *Open folder* button in the window opens it. Six
-public-domain paintings are there to start with.
+Into `SignLink/images` in the game's own data folder, next to your worlds (on Windows `%USERPROFILE%\AppData\LocalLow\IronGate\Valheim\SignLink\images`) (PNG, JPG or GIF); until 1.0.2 it was `BepInEx/config/SignLink/images`, and 1.0.3 moves them over by itself. The *Open folder* button in the window opens it. Folders
+inside it are fine: the list shows them, → opens one, ← goes back up, and a sign remembers its picture's folder. Six
+public-domain paintings and a moving GIF are there to start with.
 
 **My GIF moves for me but not for my friend. Why?**
-A GIF's frames are not saved in the world: it moves on every computer that has the GIF file in its images folder.
+A GIF's frames are not saved in the world: it moves on every computer that has the GIF file in its images folder (in
+the same folder of it as yours).
 Give your friends the file; everyone else sees its first frame. The built-in animated art pieces are different: their
 frames are saved on the sign and move for every SignLink player.
 
@@ -31,6 +33,13 @@ frames are saved on the sign and move for every SignLink player.
 The game's own sign editor cuts long text to 50 characters when Enter is pressed (Escape leaves it alone). Protect
 the sign with a ward, or hide the sign in a wall or the ground with only its picture out (3 Place slides the picture
 along the sign). With SignLink, E opens SignLink instead.
+
+**My GIF does not go on, or does not move.**
+A GIF reads with up to 5 000 frames and 1 500 million pixels in all (about 720 frames of 1920 x 1080), and to move its
+frames, shrunk to at most twice the sign's pixels (and 1024 a side), must fit in the GIF memory (256 MB; 512 or 1024 in
+Settings › Playback; the same GIF on many signs counts once). A long one plays every second, third ... frame at the
+same speed; one too big to move goes on as a still picture. The *Moving* row on 2 Content says which before you put it
+on. A shorter or smaller GIF (fewer frames, or scaled down) moves.
 
 **Big pictures make the game hitch for a moment when I walk up. Is that SignLink?**
 No, it is the game building the text of a large sign, and it happens the same way without the mod. The download
@@ -44,10 +53,9 @@ from.
 **Does it work with a controller?**
 No, keyboard and mouse only.
 
-**Is the developer API a risk?**
-It is off by default and players never need it. When switched on it listens on your own computer only (or your home
-network, if you allow it), needs a password on every request, and can only touch signs, under the same rules as the
-window. See [[Developer API|Developer-API]].
+**Does SignLink open a port or talk to the internet?**
+No. Since 1.0.3 it has no web server at all, and it never connects anywhere: everything goes through the game's own
+sign texts.
 
 **Can I use the art pieces in my own mod or pack?**
 Yes. The code is MIT and the art library is CC BY 4.0: credit "SignLink by ChesTeRcs" when you share the pieces

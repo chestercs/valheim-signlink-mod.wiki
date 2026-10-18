@@ -21,7 +21,7 @@ put it on. The result is ordinary sign text, saved in the world like any other s
 - **The server needs nothing.** No server plugin, no config sync, nothing to install for your friends.
 - **Remove the mod and it stays.** The pictures remain as normal signs.
 
-> **Version 1.0.2.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
+> **Version 1.0.3.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
 > (r2modman, Thunderstore Mod Manager), **[Nexus Mods](https://www.nexusmods.com/valheim/mods/4453)** (Vortex or by
 > hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Install](#install).
 
@@ -35,5 +35,4 @@ put it on. The result is ordinary sign text, saved in the world like any other s
 - **[[Multiplayer]]**: the size limits on a server, and what 300 KB looks like.
 - **[[Limits and tips|Limits-and-Tips]]**: what the game itself allows, and how to work with it.
 - **[[FAQ]]**: short answers to the usual questions.
-- For script writers: **[[Developer API|Developer-API]]** and the **[[API reference|API-Reference]]**.
 - Background: **[[What a sign can hold|What-a-Sign-Can-Hold]]**, **[[Credits and licence|Credits-and-Licence]]**.
