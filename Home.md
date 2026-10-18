@@ -21,9 +21,9 @@ put it on. The result is ordinary sign text, saved in the world like any other s
 - **The server needs nothing.** No server plugin, no config sync, nothing to install for your friends.
 - **Remove the mod and it stays.** The pictures remain as normal signs.
 
-> **Version 1.0.1.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
+> **Version 1.0.2.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
 > (r2modman, Thunderstore Mod Manager), **[Nexus Mods](https://www.nexusmods.com/valheim/mods/4453)** (Vortex or by
-> hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Getting started](Getting-Started).
+> hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Install](#install).
 
 
 ## Where to go next

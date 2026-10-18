@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| 🖼️ **Pictures** | Drop a PNG, JPG or GIF into a folder and pick it in game; six famous paintings come with the mod to start with. Choose how many pixels wide it is and how many metres it covers. A phone photo comes in the right way up. |
+| 🖼️ **Pictures** | Drop a PNG, JPG or GIF into a folder and pick it in game; six famous paintings and a galloping horse (a moving GIF) come with the mod to start with. Choose how many pixels wide it is and how many metres it covers. A phone photo comes in the right way up. |
 | 🧱 **Big pictures** | One sign shows up to 50 000 pixels. A bigger picture spreads over copies of the sign stacked a fraction of a millimetre apart, so it still looks like one flat, seamless picture (up to about a million pixels in single player). |
 | 🫥 **Transparency** | The see-through parts of a PNG stay empty and cost nothing. Half-transparent parts stay half transparent. The sign's own board shows through them, so keep the part over the board solid. |
 | 🐉 **Ready-made art** | **204 pieces in the Art tab, 150 of them animated:** glyph art drawn with runes and symbols (Eikthyr, The Elder, Yggdrasil, a dragon ship, Mjolnir and more) and pixel art (the cat and its friends, a boar family, necks, hens and chicks, forest animals, bears, wolves and moose, seals, fish and sea serpents, trolls, a campfire, a longship on the waves), and kitchen icons for chest labels. See them all in [the art showcase](Art-Library). |
-| 🔤 **Text with templates** | Coloured text, plus one-click pieces: a coloured block to paint a wall or a floor, a label, a symbol from a palette (runes, arrows, frames, emoji), a two-colour pattern. |
+| 🔤 **Text with templates** | Coloured text, plus one-click pieces: a coloured block to paint a wall or a floor, a label, a symbol from a palette (runes, arrows, frames, emoji), a two-colour pattern, a QR code that phones read. |
 | 💡 **Glowing or lit** | A picture glows in its own colours day and night, or takes the scene's light like normal sign text. |
 | 📐 **Any pose** | Stand a sign up, lay it face up for a floor mural, or face down for a ceiling. Tilt it, turn it, and move and resize what it holds along its face. |
 | 🎞️ **Moving pictures** | Saved animations play for every SignLink player on a shared clock. A GIF plays over its picture for everyone who has the GIF file. Players without the mod see the first frame. |
@@ -33,5 +33,8 @@
   </tr>
   <tr>
     <td colspan="2"><img src="https://raw.githubusercontent.com/chestercs/valheim-signlink-mod/main/docs/media/glow-vs-lit.jpg" alt="The same picture glowing and lit by the scene, by day and by night"><br><sub><b>Glowing or lit by the scene,</b> by day and by night.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="https://raw.githubusercontent.com/chestercs/valheim-signlink-mod/main/docs/media/qr-code.jpg" alt="A QR code of the GitHub link, framed on a stone wall between two torches"><br><sub><b>QR code.</b> The QR template: a link phones read, framed on a stone wall at sunset.</sub></td>
   </tr>
 </table>

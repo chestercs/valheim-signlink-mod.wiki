@@ -9,10 +9,12 @@ BepInExPack Valheim comes with it as a dependency.
 **With Vortex:** *Mod Manager Download* on [the Nexus Mods page](https://www.nexusmods.com/valheim/mods/4453).
 
 **By hand:** install [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/), then
-unpack `SignLink-1.0.1-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
+unpack `SignLink-1.0.2-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
 into the Valheim folder: the mod goes to `BepInEx/plugins/SignLink/`.
 
-Put your pictures into `BepInEx/config/SignLink/images`. The *Open folder* button in the window opens it.
+Put your pictures into `BepInEx/config/SignLink/images`. The *Open folder* button in the window opens it. Folders inside
+it work too: copy a whole folder in, and the Picture list shows it (→ opens a folder, ← goes back up). A sign remembers
+its picture's folder, so friends want the file in the same folder of their own images folder.
 
 All settings are in the window's *Settings* tab (the file is `BepInEx/config/PetyusPolisz.SignLink.cfg`). The full
 player guide, every setting and its default, is in [`mod/package/README.md`](Player-Guide).
@@ -28,7 +30,7 @@ Build a sign where the picture should go, then press **PageUp** (or type `/signl
 you through three steps:
 
 1. **Sign:** click a sign, use *Pick in view*, or choose one from *Signs nearby*.
-2. **Content:** write a text, pick a built-in piece, or pick a picture. A live preview shows it on the sign, for you
+2. **Content:** pick a built-in piece, pick a picture, or write a text. A live preview shows it on the sign, for you
    only, together with what it costs.
 3. **Place:** two groups, *Content* (its place and size) and *Sign* (how the sign stands, tilts and turns, and fine
    steps to move it). A highlight in the world shows where it will go: green where it will show, red where a wall or
