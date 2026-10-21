@@ -13,24 +13,26 @@
 
 ---
 
-Valheim signs take rich text, so a single sign can hold far more than a name for your chest room. SignLink makes that
-easy. Pick a photo, a piece of glyph art or a coloured label, size it in metres, tilt it onto a floor or a ceiling, and
-put it on. The result is ordinary sign text, saved in the world like any other sign:
+A Valheim sign can hold a lot more than "Wood" or "Metals". SignLink lets you put a real picture on it: your own photo,
+a famous painting, a pixel-art animal that blinks and wags its tail, or a neat coloured label for the chest room. You
+pick it, size it in metres, stand it on a wall or lay it on the floor, and put it up.
 
-- **Players without the mod see it.** Only the player who makes the picture needs SignLink.
-- **The server needs nothing.** No server plugin, no config sync, nothing to install for your friends.
-- **Remove the mod and it stays.** The pictures remain as normal signs.
+What goes on the sign is ordinary sign text, saved in your world like any other sign. That means:
 
-> **Version 1.0.3.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
+- **Your friends see it without the mod.** Only the player who makes the picture needs SignLink.
+- **The server needs nothing.** No server plugin, nothing to configure.
+- **It stays if you uninstall.** The pictures remain as normal signs.
+
+> **Version 1.1.0.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
 > (r2modman, Thunderstore Mod Manager), **[Nexus Mods](https://www.nexusmods.com/valheim/mods/4453)** (Vortex or by
-> hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Install](#install).
+> hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Install](Getting-Started#install).
 
 
 ## Where to go next
 
 - **[[Getting started|Getting-Started]]**: install it and put your first picture on a sign.
 - **[[What you can make|What-You-Can-Make]]**: pictures, big pictures, transparency, ready-made art, text, light, poses.
-- **[[Player guide|Player-Guide]]**: every step of the window, every setting and its default.
+- **[[Player guide|Player-Guide]]**: the window step by step, playing with friends, good to know.
 - **[[Art library|Art-Library]]**: all 204 built-in pieces, 150 of them animated.
 - **[[Multiplayer]]**: the size limits on a server, and what 300 KB looks like.
 - **[[Limits and tips|Limits-and-Tips]]**: what the game itself allows, and how to work with it.

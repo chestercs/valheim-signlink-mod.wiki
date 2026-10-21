@@ -15,13 +15,14 @@ The pictures stay as normal signs. Your images folder, thumbnails and settings c
 **Why does my picture look coarser on a server than in single player?**
 On a server every player who walks up downloads the signs around them first, so SignLink keeps a shared world
 playable: at most 300 KB on one sign and 600 KB for all SignLink signs within 100 m. A big picture then gets fewer,
-bigger pixels. The *Max (multiplayer)* button picks the most detail that fits. See [[Multiplayer]] for side-by-side
+bigger pixels. The *Multiplayer max* button picks the most detail that fits. See [[Multiplayer]] for side-by-side
 comparisons.
 
 **Where do my own pictures go?**
-Into `SignLink/images` in the game's own data folder, next to your worlds (on Windows `%USERPROFILE%\AppData\LocalLow\IronGate\Valheim\SignLink\images`) (PNG, JPG or GIF); until 1.0.2 it was `BepInEx/config/SignLink/images`, and 1.0.3 moves them over by itself. The *Open folder* button in the window opens it. Folders
-inside it are fine: the list shows them, → opens one, ← goes back up, and a sign remembers its picture's folder. Six
-public-domain paintings and a moving GIF are there to start with.
+Into the `SignLink/images` folder next to your worlds (on Windows
+`%USERPROFILE%\AppData\LocalLow\IronGate\Valheim\SignLink\images`): PNG, JPG or GIF. The *Open folder* button in the
+window takes you there. Folders inside it work too (→ opens one, ← goes back up). Six public-domain paintings and a
+galloping horse GIF are in it to start with.
 
 **My GIF moves for me but not for my friend. Why?**
 A GIF's frames are not saved in the world: it moves on every computer that has the GIF file in its images folder (in
@@ -35,11 +36,9 @@ the sign with a ward, or hide the sign in a wall or the ground with only its pic
 along the sign). With SignLink, E opens SignLink instead.
 
 **My GIF does not go on, or does not move.**
-A GIF reads with up to 5 000 frames and 1 500 million pixels in all (about 720 frames of 1920 x 1080), and to move its
-frames, shrunk to at most twice the sign's pixels (and 1024 a side), must fit in the GIF memory (256 MB; 512 or 1024 in
-Settings › Playback; the same GIF on many signs counts once). A long one plays every second, third ... frame at the
-same speed; one too big to move goes on as a still picture. The *Moving* row on 2 Content says which before you put it
-on. A shorter or smaller GIF (fewer frames, or scaled down) moves.
+All moving GIFs share the GIF memory (256 MB by default; 512 or 1024 MB in Settings › Playback if your PC has the
+RAM). A very long GIF plays every second or third frame at the same speed, and one too big to move at all goes up as a
+still picture. The *Moving* row on 2 Content tells you which before you put it up. A shorter or smaller GIF moves.
 
 **Big pictures make the game hitch for a moment when I walk up. Is that SignLink?**
 No, it is the game building the text of a large sign, and it happens the same way without the mod. The download
@@ -54,8 +53,24 @@ from.
 No, keyboard and mouse only.
 
 **Does SignLink open a port or talk to the internet?**
-No. Since 1.0.3 it has no web server at all, and it never connects anywhere: everything goes through the game's own
-sign texts.
+No. It never connects anywhere: everything goes through the game's own sign texts.
+
+**Which languages does SignLink support?**
+Game default (follows your game's language, English where SignLink has no translation for it), English, Magyar
+(Hungarian), 简体中文 (Simplified Chinese) and Русский (Russian). Choose one in Settings › Window › Language. The look
+is there too: Classic (dark wood and gold, the default) or Nordic (slate and amber).
+
+**Where is the Area bar in single player?**
+Single player has no size limits, so it has no Area bar either: the window's title says how much SignLink holds within
+100 m. On a server the bar shows how full the 600 KB of the area around you is.
+
+**My glowing picture looks blurry or soft. Why?**
+That is the game's Bloom effect, which makes bright colours glow around their edges. Turn **Bloom** off in the game's
+graphics settings and glowing pictures look much sharper.
+
+**Can I look around while the window is open?**
+Yes: hold the right mouse button off the window and move the mouse; let go, and the cursor is back where it was. You
+can walk, run and jump with the window open too.
 
 **Can I use the art pieces in my own mod or pack?**
 Yes. The code is MIT and the art library is CC BY 4.0: credit "SignLink by ChesTeRcs" when you share the pieces
