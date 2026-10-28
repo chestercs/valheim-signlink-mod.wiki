@@ -9,7 +9,7 @@ BepInExPack Valheim comes with it.
 **With Vortex:** *Mod Manager Download* on [the Nexus Mods page](https://www.nexusmods.com/valheim/mods/4453).
 
 **By hand:** install [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/), then
-unpack `SignLink-1.1.0-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
+unpack `SignLink-1.2.0-nexus.zip` (from Nexus Mods or [Releases](https://github.com/chestercs/valheim-signlink-mod/releases))
 into the Valheim folder. The mod ends up in `BepInEx/plugins/SignLink/`.
 
 Your pictures go into `SignLink/images` in the game's data folder, next to your worlds (on Windows

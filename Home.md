@@ -23,7 +23,7 @@ What goes on the sign is ordinary sign text, saved in your world like any other 
 - **The server needs nothing.** No server plugin, nothing to configure.
 - **It stays if you uninstall.** The pictures remain as normal signs.
 
-> **Version 1.1.0.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
+> **Version 1.2.0.** Get it on **[Thunderstore](https://thunderstore.io/c/valheim/p/PetyusPolisz/SignLink/)**
 > (r2modman, Thunderstore Mod Manager), **[Nexus Mods](https://www.nexusmods.com/valheim/mods/4453)** (Vortex or by
 > hand) or from [Releases](https://github.com/chestercs/valheim-signlink-mod/releases). See [Install](Getting-Started#install).
 

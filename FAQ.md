@@ -35,10 +35,15 @@ The game's own sign editor cuts long text to 50 characters when Enter is pressed
 the sign with a ward, or hide the sign in a wall or the ground with only its picture out (3 Place slides the picture
 along the sign). With SignLink, E opens SignLink instead.
 
+**My GIF looks pixelated.**
+Since 1.2.0 a moving GIF plays at its own size, whatever Resolution its still has: a low Resolution only makes the
+still that players without the file see coarser. If it still looks coarse, Settings › Playback › *GIF quality* may be
+on *Saver*; *Full* is the default.
+
 **My GIF does not go on, or does not move.**
 All moving GIFs share the GIF memory (256 MB by default; 512 or 1024 MB in Settings › Playback if your PC has the
-RAM). A very long GIF plays every second or third frame at the same speed, and one too big to move at all goes up as a
-still picture. The *Moving* row on 2 Content tells you which before you put it up. A shorter or smaller GIF moves.
+RAM). A very long GIF skips frames at the same speed (more GIF memory, or *GIF quality* › *Saver*, keeps more of them),
+and one too big to move at all goes up as a still picture. The *Moving* row on 2 Content tells you which before you put it up. A shorter or smaller GIF moves.
 
 **Big pictures make the game hitch for a moment when I walk up. Is that SignLink?**
 No, it is the game building the text of a large sign, and it happens the same way without the mod. The download
